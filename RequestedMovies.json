@@ -4911,6 +4911,95 @@
       "isWatching": false,
       "isMarvel": false,
       "reviewUrl": ""
+    },
+    {
+      "title": "Подарок на Рождество",
+      "requestedSeason": 0,
+      "requestedEpisodes": 0,
+      "year": "1996",
+      "type": "Фильм",
+      "tmdbId": 9279,
+      "kinopoiskId": "6300",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/6300/",
+      "altPoster": "",
+      "runtime": "1 ч 29 мин",
+      "genres": "семейный, приключения, комедия",
+      "studios": "🟢 1492 Pictures, 🟢 20th Century Fox, 🟢 Fox Family Films",
+      "budget": "60.000.000 $",
+      "revenue": "129.832.389 $",
+      "tmdbRating": "6.1",
+      "overview": "Ужасно занятый на работе отец постоянно опаздывает на семейные мероприятия. После очередной неявки на выступление собственного сына по карате он обещает купить ему на Рождество суперигрушку — Турбомена и, естественно, в суете рождественских хлопот благополучно забывает об обещании.  И вот начинается лихорадочная гонка за упомянутой игрушкой в самый последний день. Но уж больно много желающих, а игрушек осталось всего ничего.",
+      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/pvtBqCJTfrAgGk6GY1InurtsUiX.jpg",
+      "tagline": "«Иногда Нужно Быть Супергероем... чтобы Получить Идеальную Игрушку!»",
+      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+      "cast": [
+        {
+          "name": "Арнольд Шварценеггер",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/4jM3vsHIEQVeNFifiTAUDVAmiUo.jpg"
+        },
+        {
+          "name": "Синбад",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/heuiXoUOWDvoeBd9VLKryt4C1rs.jpg"
+        },
+        {
+          "name": "Фил Хартмен",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/m3QyeaVLzIo2fZJZaGbJalfD56t.jpg"
+        },
+        {
+          "name": "Джейк Ллойд",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/tp5PRiy8Ip8Vs70pUY1jeHbk2wH.jpg"
+        }
+      ],
+      "frames": [
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/tXUzUEKES9KuKdvxoSenLFlBusg.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/bKSMwxUJFmKuVLjoPN9tjAEHxsU.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/jAVUgMc2RANES18Ds7TYUSnjaNJ.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/zC7YLc1z22JlOsyITFAnZtnGN08.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/czGJUDcFVk7vfTHmM5P85vMEwt0.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/dQwaSXflIN90OZHQy6Iz0e4SuEL.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/9grhLhexmOhqwXPdFpxQpVfOp0n.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/82ZJciIDm9z6aVz1oGs59al18la.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/fVGQbEU00N2cGOHwaKBtQnYf6QU.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yWVrWHQepNHyiEIjbZD8hZBiQF6.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/fm9PRKbg6pw720XsrPjtxxLeOgW.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/2MKejOFaNW5L1jpT65tbPO0EWQC.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/jZWUSa6i9LLRL0Q8HfsdgAd9WNT.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/dKCBbq9vPtcsSSjLTsWdSyRmuHp.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/nd1aGDbRa2zBcMxYJcyTEzGFHZH.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/hgdVrpSIhWnP8YNxUnvltU0narJ.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/elgtUXowINc9qDTYnVVH9GrLmlO.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/sbPFo6FKP2PqzV5QOvkaJ55xxwI.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/djR47nzEsu7gezTvxIPDNlcnfk3.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/ywUygFeWVgaCmg33P27dRP56VdG.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/gA1gkOGNevY33TARrrQeWJDfk2q.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/2dq4Vmwi8gitqyDwA6Sf1k8dBpv.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/aNKQf9iOCNORhvDJtko5YYhnkZE.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/qCwPfe8WVYOVWzqhSi1MD5tRJIy.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/fALUfKToZ0x8627mSqUW4SotUFr.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/krsUVQ5xLK9xlET2TZVH6bHKbK9.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/xwKaX2RiIA1BEzgSRJ5cqkJkc1D.jpg"
+      ],
+      "director": {
+        "name": "Брайан Левант",
+        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/w5i30CI5PekRZry3AgME1ntEQSP.jpg"
+      },
+      "trailer": "https://www.youtube.com/watch?v=YYtx6auiDOQ",
+      "ageRating": "PG",
+      "keywords": "husband wife relationship, holiday, minnesota, christmas party, santa claus",
+      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e15466d-528e-44cc-bff8-3b4b064c0e22-profile_image-600x600.png",
+      "collection": "Подарок на Рождество (Коллекция)",
+      "id": 76,
+      "dateRequested": "26.11.2026 11:21",
+      "status": "Не смотрели",
+      "ourRating": "Без оценки",
+      "cried": false,
+      "isAuction": false,
+      "isBanned": false,
+      "isTheme": false,
+      "isWatching": false,
+      "isMarvel": false,
+      "reviewUrl": ""
     }
   ],
   "tiltnessa": [
