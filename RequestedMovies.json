@@ -5000,6 +5000,88 @@
       "isWatching": false,
       "isMarvel": false,
       "reviewUrl": ""
+    },
+    {
+      "title": "Жестокая Ночь",
+      "requestedSeason": 0,
+      "requestedEpisodes": 0,
+      "year": "2022",
+      "type": "Фильм",
+      "tmdbId": 899112,
+      "kinopoiskId": "4860756",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/4860756/",
+      "altPoster": "",
+      "runtime": "1 ч 52 мин",
+      "genres": "боевик, комедия",
+      "studios": "🟢 87North Productions, 🟢 Universal Pictures, 🟢 Original Pictures",
+      "budget": "20.000.000 $",
+      "revenue": "75.734.910 $",
+      "tmdbRating": "7.2",
+      "overview": "В канун Рождества преступники берут в заложники состоятельную семью, чтобы получить их деньги. Незадолго до этого захваченные родители подарили дочери рацию, по которой можно связаться с Сантой. Девочка вызывает подкрепление в его лице, чтобы проучить захватчиков.",
+      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/pC4u3JoBu6sMvo86HmFFhyZ6xFo.jpg",
+      "tagline": "«Тебе Лучше Быть Осторожнее»",
+      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
+      "cast": [
+        {
+          "name": "Дэвид Харбор",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+        },
+        {
+          "name": "Джон Легуизамо",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+        },
+        {
+          "name": "Беверли Д’Анджело",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/8fYQIA8dAaA4GOTxOFSKIvTqzi.jpg"
+        },
+        {
+          "name": "Алекс Хэсселл",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/ssL09IDQBkw1BtRcvvZnm6OJMSm.jpg"
+        }
+      ],
+      "frames": [
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/g9Kb3RaLjsybI1jpqHQ3QZTCYpB.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yVf9FlbRNRbtrnwgYHnmlepq6XS.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/nhLuwFNlaeTeQcHpyfmCN1BdOcl.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/utGt9pYG7Ege20lQ8AA1RiC4Pv5.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/wi67wZV4MbysjolVErs8gX9PeWC.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/twm7aDdvhnXRInzK6iiUYs9y1aO.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/zCmf96PYMXEsCOuCiavPpbkKmgt.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/dSbOVeiXwb1mIFf9rmodLPDVp2d.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/axxwxaTlAVL3RnwD2tnnNPheSbC.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/a7XEacHG7wHMD511B9bLNzI3Agy.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/y99lZbaHc5DKIcMOOi8N7PPRkIF.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/xrNVw0FeU8nNTCmMrwpvNNBn2Z1.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/b4AWg0ExihiqB0VhGX5dYGmY0kA.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/eAnGzOcS4k1bArMBjszNvEovZp1.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/xMCtvIwBDgVMBE1UZWMQ3m1kyJz.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/gpjB8mxqwPf5jvyq8offttaLOGe.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/iu6bgSsbXpv2AhR82yNwmc6pf3g.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/hwZ4UsTmg61lUBUTKzLiqhcO6cg.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/mI7SPrv1QIJGWxF6MNwKd3xiEyV.jpg"
+      ],
+      "director": {
+        "name": "Томми Виркола",
+        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/lhvD0FltdzJqrI5xr5IN90nyh6f.jpg"
+      },
+      "trailer": "",
+      "ageRating": "R",
+      "keywords": "holiday, santa claus, mercenary, saving christmas, booby trap",
+      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e15466d-528e-44cc-bff8-3b4b064c0e22-profile_image-600x600.png",
+      "collection": "Violent Night Collection",
+      "id": 77,
+      "dateRequested": "26.11.2026 11:21",
+      "status": "Не смотрели",
+      "ourRating": "Без оценки",
+      "cried": false,
+      "isAuction": false,
+      "isBanned": false,
+      "isTheme": false,
+      "isWatching": false,
+      "isMarvel": false,
+      "reviewUrl": ""
     }
   ],
   "tiltnessa": [
