@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "cherteya",
-    "lastUpdated": "08.12.2026 15:55",
+    "lastUpdated": "09.12.2026 12:54",
     "isOnlineBtnVisible": true
   },
   "susgirl1": [
@@ -4423,6 +4423,178 @@
       "reviewUrl": ""
     }
   ],
+  "filimonia": [
+    {
+      "title": "Бурлеск",
+      "requestedSeason": 0,
+      "year": "2010",
+      "type": "Фильм",
+      "tmdbId": 42297,
+      "kinopoiskId": "461904",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/461904/",
+      "altPoster": "",
+      "postUrl": "",
+      "runtime": "1 ч 59 мин",
+      "genres": "драма, мелодрама",
+      "studios": "🔴 Screen Gems | 🟢 Bedford Falls Productions",
+      "budget": "55.000.000 $",
+      "revenue": "89.500.000 $",
+      "tmdbRating": "7.2",
+      "overview": "Али — молодая амбициозная девушка из маленького городка с чудесным голосом, совсем недавно потеряла своих родителей. Теперь никому не нужная, она отправляется в большой город Лос-Анджелес, где устраивается на работу у Тесс, хозяйки ночного клуба «Бурлеск». За короткое время она находит друзей, поклонников и любовь всей своей жизни. Но может ли сказка длиться вечно? Ведь немало людей завидует этой прекрасной танцовщице…",
+      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/vOQV6Aq2nGQOKRtNDFr5ul7bMIw.jpg",
+      "tagline": "«Чтобы стать звездой, нужна легенда»",
+      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/t5S0EaBud0lT4lbn4HvIFZ4EBU.jpg",
+      "cast": [
+        {
+          "name": "Шер",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/yDglV70XMu2cBWZigp5Jxd4etfv.jpg"
+        },
+        {
+          "name": "Christina Aguilera",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/y36ML9yZNsIWnnLBBecNorsyzk0.jpg"
+        },
+        {
+          "name": "Кэм Жиганде",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kdSVRqCR0p8KZTvVkRccBLoim7L.jpg"
+        },
+        {
+          "name": "Кристен Белл",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
+        }
+      ],
+      "director": {
+        "name": "Steve Antin",
+        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/id9xROmosHeF1W4HqDu8oi2zeF3.jpg"
+      },
+      "trailer": "",
+      "ageRating": "16+",
+      "keywords": "dancer, musical, los angeles, california, burlesque, cabaret dancer",
+      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/309996de-dd8f-418d-91fb-0c76a5c0f930-profile_image-600x600.png",
+      "collection": "",
+      "id": 70,
+      "dateRequested": "22.09.2026 14:46",
+      "status": "Смотрели",
+      "ourRating": "8",
+      "cried": false,
+      "isAuction": false,
+      "isBanned": false,
+      "isTheme": false,
+      "isWatching": false,
+      "isMarvel": false,
+      "dateWatched": "25.09.2026 15:03",
+      "requestedEpisodes": 0,
+      "frames": [
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/t5S0EaBud0lT4lbn4HvIFZ4EBU.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/kKUX4xvdL5wmYpFbTg4qYAguGLP.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/vfacHQ0BQhkDdms6TFIUVx05bYY.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/4VdlFtdcDwN7rp8AsiNTfOtomOB.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/56H7AtJ5GK4UxFoHuw9QDwI7wzD.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/uw4v9I6uug15VE9n8DMN9QsslC.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/64cblz6jOEy00Z0s3jU0QZFJjOb.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/mPZlptjgk1bOlEZ3fuqXG3htmNY.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/mksDdIFQRYi2mdb5nw1ekekHl3B.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yoEHuKO2EIjhWiwVgMhaR89EFRh.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/u1HfWV9znIwahWb7NrIXOUugoIQ.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/e5hKwrYOSi7N38tC1I1uR2OHcIT.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/o9ByFu9SzckBOJuo9Bczp0SYYJp.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/iH5PkBYfjHrPNKaqYl4CvHj4HVM.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/z9alx2UfENdM6IdjXmKeKhh7VrC.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yTZv8w4Fhp2rolMEEETMbxMndCu.jpg"
+      ],
+      "tgRecordUrl": "https://t.me/cherteyavod/134"
+    },
+    {
+      "title": "Не беспокойся, дорогая",
+      "requestedSeason": 0,
+      "requestedEpisodes": 0,
+      "year": "2022",
+      "type": "Фильм",
+      "tmdbId": 619730,
+      "kinopoiskId": "1379512",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/1379512/",
+      "altPoster": "",
+      "runtime": "2 ч 2 мин",
+      "genres": "фантастика, детектив, триллер",
+      "studios": "🔴 New Line Cinema | 🟢 Vertigo Entertainment",
+      "budget": "35.000.000 $",
+      "revenue": "86.700.000 $",
+      "tmdbRating": "6.8",
+      "overview": "1950-е. Элис и Джек живут в идеальном корпоративном городке. Пока мужчины работают над секретным проектом «Победа», их жены ведут роскошный и праздный образ жизни. Однако со временем Элис начинает подозревать, что компания, в которой трудится Джек, скрывает ужасные тайны...",
+      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/2o8VQDQ3ZVGoHzjLuSfnKlrLiE9.jpg",
+      "tagline": "«Добро пожаловать к победе»",
+      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/tfCNMP37jRX3TOetuce7FLkxNKa.jpg",
+      "cast": [
+        {
+          "name": "Флоренс Пью",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+        },
+        {
+          "name": "Гарри Стайлс",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/9EKjDDD8Naa7dBH76renIjso6CP.jpg"
+        },
+        {
+          "name": "Крис Пайн",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/mi00EsvrAebidnEYK7LZxgbKYyH.jpg"
+        },
+        {
+          "name": "Оливия Уайлд",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/uNJOdMesDWGiv5Y3O10D2Axu3Es.jpg"
+        }
+      ],
+      "frames": [
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/tfCNMP37jRX3TOetuce7FLkxNKa.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/w9HBA8YJ2PbsCNAyBFxQPNVNsR4.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/rh6pisnoGi2d4FFs0Udo8eIuiPw.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/z0PogF61Je5EXkJyjDh1cyqqGvY.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/dgfkM3E2FyWfPVEZylNZSWMfvmK.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/gsEGIIAZaFURgivrrWuHbZ93tvD.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/mrRz6ZKzzW5jTLTrR0NDrmpsJtO.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/vjPGjHe0sppWcQftsNsSu8as4xd.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/veUDmmbgAGrnrWbrF7vCiZB7Yhz.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/6jC7j3V3zsFqW1jBDRe2qGK20jM.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/8hSzOz9G4iZ8efpwq8CVxiE6bCA.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/lVsXnIRWNiJuoFJCJ6EQtdRkkZ9.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/8LesIfGBA934aRC4ftBI3vkS9em.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/a7OZDoOH0eYbks2Ge9xPPV9IRoN.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/44fFupgUhOgyhm4Xzn74ujx3x0n.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/beLPANBpEVYqlFUEFumKCDDQcxL.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/1RtzuWoo3vGkQoLTKiNar2R4SXB.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/nM5aUtf34sENvNG7tNiOudqQP2G.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/xJZ6hM5kqSlbnBpucu95tqsK4BF.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/m6OMau2eRhgdlNYBGMOBLHTBIuq.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/zPVgGl9urmmIAo0jNJ5Z4yEqowQ.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/8EkzNY5DuGAlzBSY0tMWCBhQpPX.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/gcBWDAr7CyzDTr4Q6OeyzhyKVVT.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/3zI6mfNp4RNcoLwMbeftEZ2xllA.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/sa0o9yGEWb48TpkTwgHYXVdNT3x.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/xNmSbuC7Znnhlp5EoPiXGJbHm3B.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yIQ3QsLxk2QLlox9rxJFrFwILnc.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/tAh1WqnMudnQr7e7Q0umlkdzRc9.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/zyeJKGvTgRF51lhQnTMCVPJQkEp.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/o7yXhDxrL8kH8jXIOgEsPwJloFM.jpg"
+      ],
+      "director": {
+        "name": "Оливия Уайлд",
+        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/uNJOdMesDWGiv5Y3O10D2Axu3Es.jpg"
+      },
+      "trailer": "https://www.youtube.com/watch?v=juv5OTlXk2k",
+      "ageRating": "R",
+      "keywords": "suburbian idyll, cult, palm springs, psychological thriller, stepford wife",
+      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/80c2f81d-e7e0-46ce-88b8-fa2dcc1e2926-profile_image-600x600.png",
+      "collection": "",
+      "id": 78,
+      "dateRequested": "09.12.2026 12:54",
+      "status": "Не смотрели",
+      "ourRating": "Без оценки",
+      "cried": false,
+      "isAuction": false,
+      "isBanned": false,
+      "isTheme": false,
+      "isWatching": false,
+      "isMarvel": false,
+      "reviewUrl": ""
+    }
+  ],
   "pepusha_": [
     {
       "title": "Суперсемейка 2",
@@ -6075,87 +6247,6 @@
         "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/sbDkFkMtRV3H0z8By0TvhWmSb91.jpg"
       ],
       "dateWatched": "16.11.2026 15:38"
-    }
-  ],
-  "filimonia": [
-    {
-      "title": "Бурлеск",
-      "requestedSeason": 0,
-      "year": "2010",
-      "type": "Фильм",
-      "tmdbId": 42297,
-      "kinopoiskId": "461904",
-      "kinopoiskUrl": "https://www.kinopoisk.ru/film/461904/",
-      "altPoster": "",
-      "postUrl": "",
-      "runtime": "1 ч 59 мин",
-      "genres": "драма, мелодрама",
-      "studios": "🔴 Screen Gems | 🟢 Bedford Falls Productions",
-      "budget": "55.000.000 $",
-      "revenue": "89.500.000 $",
-      "tmdbRating": "7.2",
-      "overview": "Али — молодая амбициозная девушка из маленького городка с чудесным голосом, совсем недавно потеряла своих родителей. Теперь никому не нужная, она отправляется в большой город Лос-Анджелес, где устраивается на работу у Тесс, хозяйки ночного клуба «Бурлеск». За короткое время она находит друзей, поклонников и любовь всей своей жизни. Но может ли сказка длиться вечно? Ведь немало людей завидует этой прекрасной танцовщице…",
-      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/vOQV6Aq2nGQOKRtNDFr5ul7bMIw.jpg",
-      "tagline": "«Чтобы стать звездой, нужна легенда»",
-      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/t5S0EaBud0lT4lbn4HvIFZ4EBU.jpg",
-      "cast": [
-        {
-          "name": "Шер",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/yDglV70XMu2cBWZigp5Jxd4etfv.jpg"
-        },
-        {
-          "name": "Christina Aguilera",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/y36ML9yZNsIWnnLBBecNorsyzk0.jpg"
-        },
-        {
-          "name": "Кэм Жиганде",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/kdSVRqCR0p8KZTvVkRccBLoim7L.jpg"
-        },
-        {
-          "name": "Кристен Белл",
-          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
-        }
-      ],
-      "director": {
-        "name": "Steve Antin",
-        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/id9xROmosHeF1W4HqDu8oi2zeF3.jpg"
-      },
-      "trailer": "",
-      "ageRating": "16+",
-      "keywords": "dancer, musical, los angeles, california, burlesque, cabaret dancer",
-      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/309996de-dd8f-418d-91fb-0c76a5c0f930-profile_image-600x600.png",
-      "collection": "",
-      "id": 70,
-      "dateRequested": "22.09.2026 14:46",
-      "status": "Смотрели",
-      "ourRating": "8",
-      "cried": false,
-      "isAuction": false,
-      "isBanned": false,
-      "isTheme": false,
-      "isWatching": false,
-      "isMarvel": false,
-      "dateWatched": "25.09.2026 15:03",
-      "requestedEpisodes": 0,
-      "frames": [
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/t5S0EaBud0lT4lbn4HvIFZ4EBU.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/kKUX4xvdL5wmYpFbTg4qYAguGLP.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/vfacHQ0BQhkDdms6TFIUVx05bYY.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/4VdlFtdcDwN7rp8AsiNTfOtomOB.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/56H7AtJ5GK4UxFoHuw9QDwI7wzD.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/uw4v9I6uug15VE9n8DMN9QsslC.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/64cblz6jOEy00Z0s3jU0QZFJjOb.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/mPZlptjgk1bOlEZ3fuqXG3htmNY.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/mksDdIFQRYi2mdb5nw1ekekHl3B.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yoEHuKO2EIjhWiwVgMhaR89EFRh.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/u1HfWV9znIwahWb7NrIXOUugoIQ.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/e5hKwrYOSi7N38tC1I1uR2OHcIT.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/o9ByFu9SzckBOJuo9Bczp0SYYJp.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/iH5PkBYfjHrPNKaqYl4CvHj4HVM.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/z9alx2UfENdM6IdjXmKeKhh7VrC.jpg",
-        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/yTZv8w4Fhp2rolMEEETMbxMndCu.jpg"
-      ],
-      "tgRecordUrl": "https://t.me/cherteyavod/134"
     }
   ],
   "finiba0": [
