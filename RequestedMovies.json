@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "cherteya",
-    "lastUpdated": "09.12.2026 15:05",
+    "lastUpdated": "09.12.2026 16:45",
     "isOnlineBtnVisible": true
   },
   "susgirl1": [
@@ -4585,6 +4585,95 @@
       "collection": "",
       "id": 78,
       "dateRequested": "09.12.2026 12:54",
+      "status": "Не смотрели",
+      "ourRating": "Без оценки",
+      "cried": false,
+      "isAuction": false,
+      "isBanned": false,
+      "isTheme": false,
+      "isWatching": false,
+      "isMarvel": false,
+      "reviewUrl": ""
+    }
+  ],
+  "ALEVTINA_KASIMOVA": [
+    {
+      "title": "Фердинанд",
+      "requestedSeason": 0,
+      "requestedEpisodes": 0,
+      "year": "2017",
+      "type": "Мультфильм",
+      "tmdbId": 364689,
+      "kinopoiskId": "818144",
+      "kinopoiskUrl": "https://www.kinopoisk.ru/film/818144/",
+      "altPoster": "",
+      "runtime": "1 ч 46 мин",
+      "genres": "мультфильм, семейный, приключения, комедия",
+      "studios": "🟢 Blue Sky Studios, 🟢 20th Century Fox Animation",
+      "budget": "111.000.000 $",
+      "revenue": "295.038.508 $",
+      "tmdbRating": "7.2",
+      "overview": "Самому миролюбивому в мире быку, с детства предпочитавшему сидеть под деревом и нюхать цветы, а не бегать вокруг, сталкиваясь лбами с другими соплеменниками, выпал нелепый жребий судьбы — его как «самый большой, самый быстрый, самый дикий экземпляр» по ошибке выбрали для участия в бое быков в Мадриде.",
+      "poster": "https://wsrv.nl/?url=image.tmdb.org/t/p/w500/huk7QrPfjDc6eaNDCtQGwqU2P3C.jpg",
+      "tagline": "«Создан для борьбы. Рождён для любви»",
+      "backdrop": "https://wsrv.nl/?url=image.tmdb.org/t/p/original/sTOhZruocNubL0HxjvdouwCEL9I.jpg",
+      "cast": [
+        {
+          "name": "Джон Сина",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/rgB2eIOt7WyQjdgJCOuESdDlrjg.jpg"
+        },
+        {
+          "name": "Кейт Маккиннон",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/2cNetzianFcxPQbyOQnkAIkKUZE.jpg"
+        },
+        {
+          "name": "Энтони Андерсон",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/reO1OjwFdtXmiO4LMDaBj6eatzK.jpg"
+        },
+        {
+          "name": "Бобби Каннавале",
+          "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg"
+        }
+      ],
+      "frames": [
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/sTOhZruocNubL0HxjvdouwCEL9I.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/tirtMoebpAPrkHovuB4dnA4Y8do.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/xqzpw3MkSss0F8vwRPBZiJLtZe7.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/sS3TyYBiWmZbPmPqW80gg0K7ilH.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/80r42T4xabOhOjQ5k54R7BOD3xW.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/d0LyqeC14qnfgttkCnQMPUAhz2n.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/fl01uDzNPyMX4NbMcZcc6u2wWxe.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/ci7VxendpBELaX4XRm7eRzgCC2r.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/idfePdJUhEGaqqQzs8iAOileCdI.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/eoywFmCjPcWehmhZtowG1wewsjs.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/rmLkbn9IbFWj8oaH5kXiArcfLJB.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/bihRYvvmci8ZERKn9DlVdzBr1My.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/1ww07AKRNjNYeFkXVj3eUJ7fF8W.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/j4bzzQSjW1Hoq9rHBt1frq7HOrh.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/ktWMwbZdbwqqtCQOS9g2HB2oFtI.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/eHuT1DuW8EhvoKzm07t1nX89CIx.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/wD0ezHjkl0ZqPebG9Ri05ytyeo1.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/xp9Dgf7KwBYMdIxmYq3qQoQQLfe.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/rLPktUau4qv6DtPRqXSbefjqW0D.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/hhylJ3a3ftL3e514It9Sx793Uw0.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/1eeG1oGexVJh0Go32g4VnSaatkW.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/AhHWbE9ymN8lktYt9pw1vO3hUYO.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/77XtyGrbrgb4I2GR2kWLoLuBrpx.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/r0bc12n93obcTTvPN1wwxK7RXpJ.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/7Wwg3SzVf1c6JLqDnbmVkBY8GGy.jpg",
+        "https://wsrv.nl/?url=image.tmdb.org/t/p/w780/b9XfnII96PZCVMTjNB4LO4m8Y4w.jpg"
+      ],
+      "director": {
+        "name": "Carlos Saldanha",
+        "photo": "https://wsrv.nl/?url=image.tmdb.org/t/p/w185/qNoCPGQkrNX7dvGzPlgONRuOBJY.jpg"
+      },
+      "trailer": "https://www.youtube.com/watch?v=fJp10wnIV1E",
+      "ageRating": "6+",
+      "keywords": "friendship, spain, madrid, spain, europe, anthropomorphism",
+      "userAvatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d92c5ca-a472-4b50-a6a2-3c1ce6d8158f-profile_image-600x600.png",
+      "collection": "",
+      "id": 79,
+      "dateRequested": "09.12.2026 16:45",
       "status": "Не смотрели",
       "ourRating": "Без оценки",
       "cried": false,
