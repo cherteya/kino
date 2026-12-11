@@ -1,7 +1,7 @@
 {
   "_metadata_": {
     "streamer": "cherteya",
-    "lastUpdated": "10.12.2026 14:56",
+    "lastUpdated": "11.12.2026 15:07",
     "isOnlineBtnVisible": true
   },
   "susgirl1": [
@@ -4762,15 +4762,16 @@
       "collection": "",
       "id": 80,
       "dateRequested": "10.12.2026 14:56",
-      "status": "Не смотрели",
-      "ourRating": "Без оценки",
+      "status": "Смотрели",
+      "ourRating": "9",
       "cried": false,
       "isAuction": false,
       "isBanned": false,
       "isTheme": false,
       "isWatching": false,
       "isMarvel": false,
-      "reviewUrl": ""
+      "reviewUrl": "",
+      "dateWatched": "11.12.2026 15:07"
     }
   ],
   "pepusha_": [
